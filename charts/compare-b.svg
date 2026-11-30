@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2060 1858" width="2060" height="1858" font-family="DejaVu Sans, Verdana, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2E9A50"/></marker></defs>
+<rect width="2060" height="1858" fill="#FFFFFF"/>
+<text x="70" y="62" font-size="30" font-weight="bold" fill="#111">Option B: Accounts runs sign-in and onboarding</text>
+<text x="70" y="98" font-size="18" fill="#555">Accounts (accounts.pubky.app) shows the methods and runs Homegate; the Account Vault (passport.pubky.app) keeps keys, Google/Apple, the Ring QR and approvals. Suite sign-up passes App &gt;</text>
+<text x="70" y="122" font-size="18" fill="#555">Dashboard &gt; Accounts &gt; Vault &gt; Dashboard &gt; Accounts &gt; Dashboard &gt; App. Draft, not built.</text>
+<path d="M348,426 L388,426 L388,203 L428,203" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M348,470 L828,470" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M748,203 L788,203 L788,426 L828,426" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M828,671 L748,693" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M828,715 L788,715 L788,938 L748,938" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M828,1161 L348,1161" fill="none" stroke="#2E9A50" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#ag)"/>
+<path d="M828,1205 L788,1205 L788,1633 L748,1633" fill="none" stroke="#2E9A50" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#ag)"/>
+<path d="M748,1673 L1228,1651" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M1228,1695 L748,1713" fill="none" stroke="#2E9A50" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#ag)"/>
+<path d="M428,1673 L388,1673 L388,1205 L348,1205" fill="none" stroke="#2E9A50" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#ag)"/>
+<path d="M1548,693 L1628,693" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M988,778 L988,1108" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M1228,938 L1188,938 L1188,1183 L1148,1183" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M988,523 L988,608" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M1148,448 L1228,448" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M1548,448 L1628,448" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M1388,533 L1388,598" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<path d="M1388,788 L1388,863" fill="none" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="28" y="393" width="320" height="110" rx="14" fill="#F1F2F4" stroke="#8A9099" stroke-width="2.4"/>
+<text x="188" y="444" font-size="18" font-weight="bold" fill="#333A44" text-anchor="middle">App</text>
+<text x="188" y="464" font-size="15.5" fill="#333A44" text-anchor="middle">Log in button (SDK)</text>
+<rect x="428" y="143" width="320" height="120" rx="14" fill="#FFF3E6" stroke="#F0A040" stroke-width="2.4"/>
+<text x="588" y="178" font-size="18" font-weight="bold" fill="#7A4A0C" text-anchor="middle">Dashboard</text>
+<text x="588" y="198" font-size="15.5" fill="#7A4A0C" text-anchor="middle">suite apps only. Valid parent</text>
+<text x="588" y="220" font-size="15.5" fill="#7A4A0C" text-anchor="middle">grant: child grant at once, no</text>
+<text x="588" y="240" font-size="15.5" fill="#7A4A0C" text-anchor="middle">pop-up steps</text>
+<rect x="428" y="628" width="320" height="130" rx="14" fill="#FDEDEE" stroke="#E06B74" stroke-width="2.4"/>
+<text x="588" y="668" font-size="18" font-weight="bold" fill="#7E1F27" text-anchor="middle">Google / Apple</text>
+<text x="588" y="688" font-size="15.5" fill="#7E1F27" text-anchor="middle">ID token + Drive or iCloud</text>
+<text x="588" y="710" font-size="15.5" fill="#7E1F27" text-anchor="middle">access. Pop-up, opened by a click</text>
+<text x="588" y="730" font-size="15.5" fill="#7E1F27" text-anchor="middle">on the Vault</text>
+<rect x="428" y="878" width="320" height="120" rx="14" fill="#E6F7F7" stroke="#2AA6A6" stroke-width="2.4"/>
+<text x="588" y="923" font-size="18" font-weight="bold" fill="#0E5555" text-anchor="middle">Ring / Bitkit</text>
+<text x="588" y="944" font-size="15.5" fill="#0E5555" text-anchor="middle">scans the QR: approves, or</text>
+<text x="588" y="965" font-size="15.5" fill="#0E5555" text-anchor="middle">creates the key and signs up</text>
+<rect x="1628" y="373" width="320" height="150" rx="14" fill="#F3EDFC" stroke="#9A6BE0" stroke-width="2.4"/>
+<text x="1788" y="402" font-size="18" font-weight="bold" fill="#4A2382" text-anchor="middle">Homegate</text>
+<text x="1788" y="422" font-size="15.5" fill="#4A2382" text-anchor="middle">methods on per config. SMS,</text>
+<text x="1788" y="444" font-size="15.5" fill="#4A2382" text-anchor="middle">Lightning, IP, invite code:</text>
+<text x="1788" y="464" font-size="15.5" fill="#4A2382" text-anchor="middle">signupCode + homeserverPubky.</text>
+<text x="1788" y="486" font-size="15.5" fill="#4A2382" text-anchor="middle">Google/Apple module: sign-up</text>
+<text x="1788" y="506" font-size="15.5" fill="#4A2382" text-anchor="middle">check + backup key</text>
+<rect x="1628" y="638" width="320" height="110" rx="14" fill="#F7F7F8" stroke="#B0B4BB" stroke-width="2.4"/>
+<text x="1788" y="678" font-size="18" font-weight="bold" fill="#333A44" text-anchor="middle">Homeserver</text>
+<text x="1788" y="699" font-size="15.5" fill="#333A44" text-anchor="middle">sign-up with the code, then the</text>
+<text x="1788" y="720" font-size="15.5" fill="#333A44" text-anchor="middle">pkarr record</text>
+<rect x="828" y="1108" width="320" height="150" rx="14" fill="#EAF7EE" stroke="#3FAE63" stroke-width="2.4"/>
+<text x="988" y="1158" font-size="18" font-weight="bold" fill="#185C2E" text-anchor="middle">Account Vault: Authorize</text>
+<text x="988" y="1178" font-size="15.5" fill="#185C2E" text-anchor="middle">external app: its own grant.</text>
+<text x="988" y="1200" font-size="15.5" fill="#185C2E" text-anchor="middle">Suite: the Dashboard&#x27;s parent</text>
+<text x="988" y="1220" font-size="15.5" fill="#185C2E" text-anchor="middle">grant. Signed here or in Ring</text>
+<rect x="428" y="1608" width="320" height="130" rx="14" fill="#FFF3E6" stroke="#F0A040" stroke-width="2.4"/>
+<text x="588" y="1648" font-size="18" font-weight="bold" fill="#7A4A0C" text-anchor="middle">Dashboard</text>
+<text x="588" y="1668" font-size="15.5" fill="#7A4A0C" text-anchor="middle">gets the parent grant. Child</text>
+<text x="588" y="1690" font-size="15.5" fill="#7A4A0C" text-anchor="middle">grant to Accounts (profile), then</text>
+<text x="588" y="1710" font-size="15.5" fill="#7A4A0C" text-anchor="middle">to the app</text>
+<rect x="1228" y="1598" width="320" height="150" rx="14" fill="#EAF2FE" stroke="#5B8DEF" stroke-width="2.4"/>
+<text x="1388" y="1637" font-size="18" font-weight="bold" fill="#1D3F8A" text-anchor="middle">Accounts: profile (suite</text>
+<text x="1388" y="1658" font-size="18" font-weight="bold" fill="#1D3F8A" text-anchor="middle">apps)</text>
+<text x="1388" y="1679" font-size="15.5" fill="#1D3F8A" text-anchor="middle">child grant from the Dashboard.</text>
+<text x="1388" y="1700" font-size="15.5" fill="#1D3F8A" text-anchor="middle">Hidden if profile.json exists; no</text>
+<text x="1388" y="1721" font-size="15.5" fill="#1D3F8A" text-anchor="middle">skip if required</text>
+<rect x="28" y="1123" width="320" height="120" rx="14" fill="#F1F2F4" stroke="#8A9099" stroke-width="2.4"/>
+<text x="188" y="1158" font-size="18" font-weight="bold" fill="#333A44" text-anchor="middle">App signed in</text>
+<text x="188" y="1178" font-size="15.5" fill="#333A44" text-anchor="middle">external: own grant. Suite: child</text>
+<text x="188" y="1200" font-size="15.5" fill="#333A44" text-anchor="middle">grant, exchanged for its own</text>
+<text x="188" y="1220" font-size="15.5" fill="#333A44" text-anchor="middle">session</text>
+<rect x="828" y="373" width="320" height="150" rx="14" fill="#EAF2FE" stroke="#5B8DEF" stroke-width="2.4"/>
+<text x="988" y="422" font-size="18" font-weight="bold" fill="#1D3F8A" text-anchor="middle">Accounts: sign-in screen</text>
+<text x="988" y="444" font-size="15.5" fill="#1D3F8A" text-anchor="middle">pubkys from the bridge, Google,</text>
+<text x="988" y="464" font-size="15.5" fill="#1D3F8A" text-anchor="middle">Apple, Ring/Bitkit, Import,</text>
+<text x="988" y="486" font-size="15.5" fill="#1D3F8A" text-anchor="middle">Create a pubky</text>
+<rect x="828" y="608" width="320" height="170" rx="14" fill="#EAF7EE" stroke="#3FAE63" stroke-width="2.4"/>
+<text x="988" y="657" font-size="18" font-weight="bold" fill="#185C2E" text-anchor="middle">Account Vault: existing</text>
+<text x="988" y="678" font-size="18" font-weight="bold" fill="#185C2E" text-anchor="middle">pubky</text>
+<text x="988" y="699" font-size="15.5" fill="#185C2E" text-anchor="middle">one more click for Google/Apple</text>
+<text x="988" y="720" font-size="15.5" fill="#185C2E" text-anchor="middle">(pop-up rule). Ring QR here: it</text>
+<text x="988" y="741" font-size="15.5" fill="#185C2E" text-anchor="middle">holds the app&#x27;s secret</text>
+<rect x="1228" y="363" width="320" height="170" rx="14" fill="#EAF2FE" stroke="#5B8DEF" stroke-width="2.4"/>
+<text x="1388" y="422" font-size="18" font-weight="bold" fill="#1D3F8A" text-anchor="middle">Accounts: create a pubky</text>
+<text x="1388" y="444" font-size="15.5" fill="#1D3F8A" text-anchor="middle">pick a Homegate, GET /info. Runs</text>
+<text x="1388" y="464" font-size="15.5" fill="#1D3F8A" text-anchor="middle">SMS, Lightning, IP, invite code.</text>
+<text x="1388" y="486" font-size="15.5" fill="#1D3F8A" text-anchor="middle">Google/Apple go to the Vault</text>
+<rect x="1228" y="598" width="320" height="190" rx="14" fill="#EAF7EE" stroke="#3FAE63" stroke-width="2.4"/>
+<text x="1388" y="646" font-size="18" font-weight="bold" fill="#185C2E" text-anchor="middle">Account Vault: key</text>
+<text x="1388" y="668" font-size="15.5" fill="#185C2E" text-anchor="middle">gets signupCode + homeserverPubky</text>
+<text x="1388" y="688" font-size="15.5" fill="#185C2E" text-anchor="middle">+ homegate, shows the homeserver.</text>
+<text x="1388" y="710" font-size="15.5" fill="#185C2E" text-anchor="middle">Browser: key + backup. Ring:</text>
+<text x="1388" y="730" font-size="15.5" fill="#185C2E" text-anchor="middle">sign-up QR. Google/Apple sign-up</text>
+<text x="1388" y="752" font-size="15.5" fill="#185C2E" text-anchor="middle">runs here</text>
+<rect x="1228" y="863" width="320" height="150" rx="14" fill="#EAF2FE" stroke="#5B8DEF" stroke-width="2.4"/>
+<text x="1388" y="902" font-size="18" font-weight="bold" fill="#1D3F8A" text-anchor="middle">Accounts: profile (external</text>
+<text x="1388" y="923" font-size="18" font-weight="bold" fill="#1D3F8A" text-anchor="middle">apps)</text>
+<text x="1388" y="944" font-size="15.5" fill="#1D3F8A" text-anchor="middle">suite apps go straight on. Needs</text>
+<text x="1388" y="965" font-size="15.5" fill="#1D3F8A" text-anchor="middle">its own grant first: browser key</text>
+<text x="1388" y="986" font-size="15.5" fill="#1D3F8A" text-anchor="middle">no click, Ring a second approval</text>
+<rect x="1628" y="944" width="320" height="330" rx="14" fill="#FFFFFF" stroke="#B9BEC6" stroke-width="2.4"/>
+<text x="1788" y="1000" font-size="18" font-weight="bold" fill="#222222" text-anchor="middle">Settings</text>
+<text x="1788" y="1021" font-size="15.5" fill="#222222" text-anchor="middle">SDK: instance (default</text>
+<text x="1788" y="1042" font-size="15.5" fill="#222222" text-anchor="middle">accounts.pubky.app),</text>
+<text x="1788" y="1063" font-size="15.5" fill="#222222" text-anchor="middle">profile=required. Accounts: known</text>
+<text x="1788" y="1084" font-size="15.5" fill="#222222" text-anchor="middle">Homegates. Vault: VAULT_ORIGIN,</text>
+<text x="1788" y="1105" font-size="15.5" fill="#222222" text-anchor="middle">ACCOUNTS_ORIGIN, Google client +</text>
+<text x="1788" y="1126" font-size="15.5" fill="#222222" text-anchor="middle">Apple Services ID + iCloud</text>
+<text x="1788" y="1147" font-size="15.5" fill="#222222" text-anchor="middle">container. Contract: signupCode</text>
+<text x="1788" y="1168" font-size="15.5" fill="#222222" text-anchor="middle">(optional), homeserverPubky,</text>
+<text x="1788" y="1189" font-size="15.5" fill="#222222" text-anchor="middle">homegate; Vault may pass a public</text>
+<text x="1788" y="1210" font-size="15.5" fill="#222222" text-anchor="middle">key first. Homegate: methods on</text>
+<text x="1788" y="1231" font-size="15.5" fill="#222222" text-anchor="middle">per config, GET /info.</text>
+<rect x="396" y="302" width="86" height="25" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="402" y="320" font-size="14.5" fill="#444" text-anchor="start">suite app</text>
+<rect x="533" y="439" width="110" height="25" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="588" y="457" font-size="14.5" fill="#444" text-anchor="middle">external app</text>
+<rect x="796" y="292" width="86" height="44" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="802" y="310" font-size="14.5" fill="#444" text-anchor="start">no parent</text>
+<text x="802" y="330" font-size="14.5" fill="#444" text-anchor="start">grant</text>
+<rect x="770" y="651" width="37" height="25" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="788" y="669" font-size="14.5" fill="#444" text-anchor="middle">SSO</text>
+<rect x="796" y="814" width="69" height="25" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="802" y="832" font-size="14.5" fill="#444" text-anchor="start">Ring QR</text>
+<rect x="545" y="1167" width="86" height="44" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="588" y="1185" font-size="14.5" fill="#2E9A50" text-anchor="middle">external:</text>
+<text x="588" y="1204" font-size="14.5" fill="#2E9A50" text-anchor="middle">grant</text>
+<rect x="796" y="1397" width="110" height="44" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="802" y="1415" font-size="14.5" fill="#2E9A50" text-anchor="start">suite:</text>
+<text x="802" y="1434" font-size="14.5" fill="#2E9A50" text-anchor="start">parent grant</text>
+<rect x="937" y="1631" width="102" height="25" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="988" y="1649" font-size="14.5" fill="#444" text-anchor="middle">child grant</text>
+<rect x="962" y="1710" width="53" height="25" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="988" y="1728" font-size="14.5" fill="#2E9A50" text-anchor="middle">saved</text>
+<rect x="396" y="1426" width="102" height="25" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="402" y="1444" font-size="14.5" fill="#2E9A50" text-anchor="start">child grant</text>
+<rect x="1553" y="662" width="69" height="25" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="1588" y="680" font-size="14.5" fill="#444" text-anchor="middle">sign up</text>
+<rect x="996" y="544" width="86" height="44" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="1002" y="562" font-size="14.5" fill="#444" text-anchor="start">existing,</text>
+<text x="1002" y="580" font-size="14.5" fill="#444" text-anchor="start">SSO, Ring</text>
+<rect x="1157" y="417" width="61" height="25" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="1188" y="435" font-size="14.5" fill="#444" text-anchor="middle">Create</text>
+<rect x="1557" y="417" width="61" height="25" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="1588" y="435" font-size="14.5" fill="#444" text-anchor="middle">verify</text>
+<rect x="1396" y="544" width="78" height="44" rx="6" fill="#FFFFFF" opacity="0.92"/>
+<text x="1402" y="562" font-size="14.5" fill="#444" text-anchor="start">contract</text>
+<text x="1402" y="580" font-size="14.5" fill="#444" text-anchor="start">(bridge)</text>
+<rect x="70" y="1802" width="22" height="22" rx="5" fill="#F1F2F4" stroke="#8A9099" stroke-width="2"/>
+<text x="100" y="1819" font-size="16" fill="#444">App</text>
+<rect x="154.5" y="1802" width="22" height="22" rx="5" fill="#FFF3E6" stroke="#F0A040" stroke-width="2"/>
+<text x="184.5" y="1819" font-size="16" fill="#444">Dashboard</text>
+<rect x="296.0" y="1802" width="22" height="22" rx="5" fill="#FDEDEE" stroke="#E06B74" stroke-width="2"/>
+<text x="326.0" y="1819" font-size="16" fill="#444">Google / Apple</text>
+<rect x="485.0" y="1802" width="22" height="22" rx="5" fill="#E6F7F7" stroke="#2AA6A6" stroke-width="2"/>
+<text x="515.0" y="1819" font-size="16" fill="#444">Ring / Bitkit</text>
+<rect x="664.5" y="1802" width="22" height="22" rx="5" fill="#F3EDFC" stroke="#9A6BE0" stroke-width="2"/>
+<text x="694.5" y="1819" font-size="16" fill="#444">Homegate</text>
+<rect x="796.5" y="1802" width="22" height="22" rx="5" fill="#F7F7F8" stroke="#B0B4BB" stroke-width="2"/>
+<text x="826.5" y="1819" font-size="16" fill="#444">Homeserver</text>
+<rect x="947.5" y="1802" width="22" height="22" rx="5" fill="#EAF7EE" stroke="#3FAE63" stroke-width="2"/>
+<text x="977.5" y="1819" font-size="16" fill="#444">Account Vault</text>
+<rect x="1127.0" y="1802" width="22" height="22" rx="5" fill="#EAF2FE" stroke="#5B8DEF" stroke-width="2"/>
+<text x="1157.0" y="1819" font-size="16" fill="#444">Accounts</text>
+<path d="M1273.0,1813 L1317.0,1813" stroke="#444" stroke-width="2.4" marker-end="url(#ar)"/>
+<text x="1327.0" y="1819" font-size="16" fill="#444">request</text>
+<path d="M1417.0,1813 L1461.0,1813" stroke="#2E9A50" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#ag)"/>
+<text x="1471.0" y="1819" font-size="16" fill="#444">result comes back</text>
+</svg>
