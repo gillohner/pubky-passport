@@ -38,7 +38,7 @@ Calls below come from Passport `main` (SDK 0.18.0), Homegate `master`, pubky-cor
 - **Dashboard → Vault:** `passport.pubky.app/authorize#d=pubkyauth://parent_grant?caps=…&relay=…&cid=…&cpk=…&epk=…`.
 - **Dashboard → App or Accounts:** `<callback>#approval=<HPKE-encrypted child approval>&state=…`. Fragment only.
 - **Vault ↔ Accounts:** the bridge, a hidden Vault page that only Accounts may frame. Messages go over a `MessageChannel`: public keys, Accounts' signed grant, storage use, the grant list. Never the key, recovery phrase, wrapping key or Google/Apple tokens.
-- **Option B only, Accounts → Vault:** the sign-up contract `{ signupCode, homeserverPubky, homegate, request }` is stored through the bridge. The pop-up then goes to `passport.pubky.app/continue?h=<handoff id>`, so the code never sits in a URL.
+- **Option B only, Accounts → Vault:** the sign-up contract `{ signupCode, homeserverPubky, homegate, request }` is stored through the bridge. The pop-up then goes to `passport.pubky.app/continue#h=<handoff id>`, so the code never sits in a URL.
 
 ## Who sees what (privacy)
 
@@ -206,7 +206,7 @@ sequenceDiagram
   Acc->>HG: POST /sms_verification/validate_code { phone, code }
   HG-->>Acc: { valid, signupCode, homeserverPubky }
   Acc->>V: bridge: handoff.save { signupCode, homeserverPubky, homegate, request } (proposed)
-  Acc->>V: pop-up to passport.pubky.app/continue?h=handoff id
+  Acc->>V: pop-up to passport.pubky.app/continue#h=handoff id
   Note over V: shows the homeserver, user picks recovery file or Google/Apple backup
   V->>HS: POST /signup?signup_token=signupCode, publish pkarr
   V->>Acc: pop-up back to Accounts, Accounts' grant via bridge (no click)
@@ -233,7 +233,7 @@ sequenceDiagram
   PA->>D: startRedirectAuthFlow /authorize?cid, caps, cpk, epk, state
   D->>Acc: no parent grant: accounts.pubky.app/signin#d=pubkyauth://parent_grant?...
   Note over Acc: user clicks Continue with Google on Accounts
-  Acc->>V: bridge: handoff.save { provider: google, homegate, request } (proposed), go to /continue?h=id
+  Acc->>V: bridge: handoff.save { provider: google, homegate, request } (proposed), go to /continue#h=id
   Note over V: user clicks Continue with Google again (a pop-up can only open from a click on the Vault)
   V->>G: pop-up oauth2/v2/auth, userinfo, Drive (as A1)
   V->>HG: POST /google_verification, POST backup key (proposed)
